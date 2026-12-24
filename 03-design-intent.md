@@ -25,6 +25,7 @@ Uniti's architecture resolves that tension structurally. Coherence comes from **
 | **Authority that can be spread safely** | Rules and permissions are enforced at the gates for everyone equally, so decisions can sit with the people closest to the work without risk |
 | **Decisions with owners** | AI proposes; people decide. Every important decision is made by a named person, so autonomy comes with accountability |
 | **Trust without oversight** | Memory never erases and every answer has a trace, so anyone can check what happened and why, instead of relying on someone at the top to vouch for it |
+| **Composed, not imposed** | Each team composes the modules its work needs. Teams can differ in how they work while the shared graph and Standard keep the meaning of their words the same |
 | **Many authors, no conflicts** | Every piece of meaning has its own owner and address; modules by different people and teams combine without overwriting one another |
 | **Rules that belong to the organisation** | The rules are readable content, changed through agreed processes, not fixed by a vendor or hidden in code |
 | **Networks, not just organisations** | Because everyone speaks one open Standard, independent organisations can coordinate as one network while each stays fully its own |
@@ -46,6 +47,7 @@ Uniti's architecture resolves that tension structurally. Coherence comes from **
 
 - **No more switching.** Documents, tables, schedules, boards and conversations are mediums onto the same graph, not islands to copy between. *Foundation in v1: one graph, views composed for each reader (C2, C13).*
 - **Start from an intention, not a tool.** People say what they want to do, and the work takes shape around it. *Intended.*
+- **Environments composed for a purpose.** A team launching a product composes conversation, documents, commitments and decisions into one environment; another team composes the same modules differently. *Modules: v1; composing environments and templates: intended.*
 - **Context comes to you.** The system knows what your work touches, so what you need is brought to you instead of searched for. *Foundation in v1: traced answers (C3); intended: context across people's work.*
 - **Agents inside the work.** Because meaning is shared, an agent can act in any medium with the same understanding, and its work comes back through the gates for a person to approve. *In v1 through MCP (C6); mediums intended.*
 - **Conversations that leave a record.** At the end of a meeting, agents summarise needs, promises and decisions; people approve them before they become part of the graph. *Intended.*

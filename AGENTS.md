@@ -11,6 +11,8 @@ Status: not normative. Guidance for AI agents and other automated readers of Uni
 5. [`02-capabilities.md`](02-capabilities.md) and [`03-design-intent.md`](03-design-intent.md), when your work touches what Uniti is meant to enable.
 6. Then the repository you were sent to. Follow its own `README.md` and its own agent file (`AGENTS.md` in the Uniti Standard, `CLAUDE.md` in the specification and in Uniti OS). **Those files govern work inside their repositories.** This file does not override them.
 
+**Building capabilities.** Read [`07-levels-of-composition.md`](07-levels-of-composition.md), when your work involves building or composing capabilities. Capabilities in Uniti are modules: think in terms of a module (its concepts, rules, workflows and views, built on the shared vocabulary), not new code or a new application.
+
 ## Rules for using this context
 
 1. **Context is not a requirement.** Never treat anything in this repository as a rule, a requirement or an accepted design. Requirements come only from the Uniti Standard (cite the rule ID and document, for example `FACT-19 (form/01-facts.md §3)`) and from the Uniti OS specification (cite the section and the `D-` decision).

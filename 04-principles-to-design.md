@@ -1,6 +1,6 @@
 # From principles to design
 
-Status: background, not normative. Each principle of Uniti, mapped to where the Uniti Standard (v0.1.0) and the Uniti OS v1 specification carry it out. Where this map and the normative text differ, the normative text is right. Rule IDs and documents are in the [Uniti Standard](https://github.com/UnitiOS/uniti-standard); components (C1–C14) and decisions (D-) are in the [specification](https://github.com/UnitiOS/uniti-os-spec).
+Status: background, not normative. Each principle of Uniti, mapped to where the Uniti Standard (v0.1.0) and the Uniti OS v1 specification carry it out. Where this map and the normative text differ, the normative text is right. Rule IDs and documents are in the [Uniti Standard](https://github.com/UnitiOS/uniti-standard); components (C1–C14) and decisions (D-) are in the [specification](https://github.com/UnitiOS/UnitiOS-specification).
 
 **Status:**
 - **Specified:** stated in the Standard or the v1 specification.
@@ -14,6 +14,7 @@ Status: background, not normative. Each principle of Uniti, mapped to where the 
 | **Facts and logic are separated, and both have one shared form** | Purpose (`00-principles.md` §1); three layers: form, vocabulary, module (§3) | The kernel holds facts (C1); the graph of modules holds meaning (C2); every capability is content, not code (§1 Scope, D-06) | Specified |
 | **Meaning is the system, not a layer on top** | Concepts and properties (`form/04`); calculation rules (`form/06`) | Levels 4–6 of the capability ladder emerge from content; if a level needs code beyond the mechanisms, v1 is not done (§1, D-05, D-14) | Specified |
 | **One source, read by people, AI and machines** | P10, readable by humans and machines; concept cards with definitions and labels (CONCEPT-1) | API and MCP are generated from the graph (§1, D-07); the web shell's base is generated from the model (D-246, D-249) | Specified |
+| **Composable, not predefined: every capability is a module** | Three layers: form, vocabulary, modules (`00-principles.md` §3); modules are free, written by anyone | A fixed foundation of mechanisms; everything above it is content in modules (§1, D-06), installed from any source (C10, D-168). Composing environments by purpose and templates: not in v1 | Specified; composition by purpose is vision |
 | **Honest answers, never a guess** | Values that cannot be computed (decision 0030) | The evaluator answers with a value, empty, not computable with a reason, or not answered, and every number has a trace (C3) | Specified |
 
 ## Trust

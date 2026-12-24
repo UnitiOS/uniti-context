@@ -3,7 +3,7 @@
 Status: background, not normative. The words used across Uniti, what they mean, and **which source has the final word**.
 
 - For any term the Uniti Standard defines, its [glossary](https://github.com/UnitiOS/uniti-standard/blob/master/01-glossary.md) is the authority. The definitions below are short paraphrases. The Standard uses American spelling ("organization"); this repository uses British ("organisation"). They mean the same thing.
-- For the system's own terms (kernel, gate, door, component), §2 of the [specification](https://github.com/UnitiOS/uniti-os-spec) is the authority.
+- For the system's own terms (kernel, gate, door, component), §2 of the [specification](https://github.com/UnitiOS/UnitiOS-specification) is the authority.
 - Terms marked **vision** belong to Uniti's intended direction and are defined nowhere normative yet.
 
 ## The Standard's core terms
@@ -49,6 +49,10 @@ Status: background, not normative. The words used across Uniti, what they mean, 
 | **Commitment** | A promise to meet a need, living in exactly one project or circle ("tasks" are called commitments) | Vision |
 | **Re:Gen** | The intended way value flows back to builders, the modules they build on and the commons | Vision |
 | **Commons module / enterprise module** | Essential modules, always free / open modules whose builders may set a price that applies only once real value is created | Vision, still being shaped |
+| **Application** | In the spec, the one private module every organisation normally has: which modules and which versions it uses together. It assembles and changes no computed result. Not an app in the everyday sense | Spec §2, D-39 |
+| **Composition** | Modules composed and configured into an environment for one purpose; level 3 in [`07-levels-of-composition.md`](07-levels-of-composition.md) | Vision |
+| **Template** | A composition saved and shared for reuse, carrying a proven way of working | Vision |
+| **Specialised system** | A rich composition for a complex domain, built on the same graph, with connected services where heavy computation is needed | Vision |
 | **Regeneration** | Renewing what a system draws on, so it grows stronger as it grows; the opposite of extraction | Purpose |
 
 ## Watch for

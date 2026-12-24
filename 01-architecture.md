@@ -1,6 +1,6 @@
 # The architecture in plain words
 
-Status: background, not normative. A plain-language guide to the architecture of Uniti OS v1. The authority is the [Uniti OS specification](https://github.com/UnitiOS/uniti-os-spec) (§2 Architecture and §3 Components) and the [Uniti Standard](https://github.com/UnitiOS/uniti-standard). Component numbers (C1–C14) and decisions (D-) refer to the specification.
+Status: background, not normative. A plain-language guide to the architecture of Uniti OS v1. The authority is the [Uniti OS specification](https://github.com/UnitiOS/UnitiOS-specification) (§2 Architecture and §3 Components) and the [Uniti Standard](https://github.com/UnitiOS/uniti-standard). Component numbers (C1–C14) and decisions (D-) refer to the specification.
 
 ## In one sentence
 
@@ -53,6 +53,25 @@ The model store holds **meaning**, in versioned **modules**:
 Each module has an owner, built into its address, and declares what it builds on. Every piece of logic carries **examples**: small cases with a result that must come out, which a machine checks before the module is accepted.
 
 **Together, the kernel and the model store are the graph**: connected facts, and the meaning that says what they are and how they relate.
+
+### Modules: the building blocks
+
+Modularity is the DNA of Uniti. Only a small foundation is fixed: the kernel, the evaluator, the gates, identity and the module lifecycle (spec §1, D-06). Every capability above it, from a calculation rule to an agent workflow and the Studio itself, is content written in modules.
+
+| Modules hold | Written as | Where |
+|---|---|---|
+| **Knowledge** | Concepts, properties and relationships | Standard `form/04`, `form/05` |
+| **Logic** | Calculation rules and constraints | Standard `form/06` |
+| **Actions and permissions** | What may be done, and by whom | Spec C4 |
+| **Workflows** | Reactions, and what an agent may do | Spec C5, C6 |
+| **Presentation** | Views, and screens generated from the meaning. Views are content like everything else, so agents understand them and people refine them | Spec C13, C14 |
+| **Identity and lifecycle** | An owner in its address, a version, its dependencies, examples as proof | Standard `form/02`, `form/07`, `form/08`; spec C10 |
+
+**Capabilities, not predefined applications.** Organisations aren't forced into fixed product categories. A CRM can be one module that resembles a familiar component, or a composition of more basic modules: people, relationships, conversations, commitments. The mechanism supports both, and another organisation can compose the same modules into something with no existing software equivalent.
+
+**Levels of composition.** People create at five levels: building blocks, modules, compositions for a purpose, templates, and specialised systems for complex domains, all on the same graph. The first three exist in v1; the rest build on them. Most people start by describing what they need, and the system composes it from modules. In depth: [`07-levels-of-composition.md`](07-levels-of-composition.md).
+
+Because every module speaks the same Standard and lives in the same graph, modules built by different people combine without conflict and understand one another's meaning.
 
 ## 2. One thinker: the evaluator (C3)
 
