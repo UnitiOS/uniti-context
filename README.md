@@ -2,7 +2,7 @@
 
 **Uniti** is an open, AI-native operating system for organisations. **Project Uniti** is the collective effort to build it together, as a commons owned by no one.
 
-This repository is the **starting point for builders and AI agents**. It explains what Uniti is made of, the design commitments behind it, and how the other repositories fit together, so that the [Uniti Standard](https://github.com/UnitiOS/uniti-standard) and the [Uniti OS specification](https://github.com/UnitiOS/UnitiOS-specification) make sense before you open them.
+This repository is the **starting point for builders and AI agents**. It explains what Uniti is made of, the design commitments behind it, and how the other repositories fit together, so that the [Uniti Standard](https://github.com/UnitiOS/uniti-standard) and the [Uniti OS specification](https://github.com/UnitiOS/uniti-os-spec) make sense before you open them.
 
 Looking for *why* Uniti exists and the future it serves? That is on the website: **[read the vision →](https://unitios.github.io/uniti-site/)**
 
@@ -63,7 +63,7 @@ In depth: [`03-design-intent.md`](03-design-intent.md). Every capability describ
 |---|---|---|---|
 | **Orientation** | **This one** | What Uniti is made of, and the commitments behind it | Background. Not normative |
 | **The language** | [uniti-standard](https://github.com/UnitiOS/uniti-standard) | How an organisation's facts and logic are written down, in one shared form | Normative. v0.1.0, locked |
-| **The first system** | [UnitiOS-specification](https://github.com/UnitiOS/UnitiOS-specification) | What Uniti OS v1 does, as seen from outside | Normative for v1. Closed 11 Dec 2026 |
+| **The first system** | [uniti-os-spec](https://github.com/UnitiOS/uniti-os-spec) | What Uniti OS v1 does, as seen from outside | Normative for v1. Closed 11 Dec 2026 |
 | **The build** | [uniti-os](https://github.com/UnitiOS/uniti-os) | The implementation in Rust, its guide and its progress | Code and build decisions |
 
 ## Reading order

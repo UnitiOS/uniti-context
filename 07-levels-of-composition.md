@@ -1,6 +1,6 @@
 # Levels of composition
 
-Status: background, not normative. How people create with Uniti, from a single building block to a complete specialised system. Each level builds on the one before, with more complexity, customisation and independence. Where a level exists today, the authority is the [Uniti Standard](https://github.com/UnitiOS/uniti-standard) and the [Uniti OS specification](https://github.com/UnitiOS/UnitiOS-specification).
+Status: background, not normative. How people create with Uniti, from a single building block to a complete specialised system. Each level builds on the one before, with more complexity, customisation and independence. Where a level exists today, the authority is the [Uniti Standard](https://github.com/UnitiOS/uniti-standard) and the [Uniti OS specification](https://github.com/UnitiOS/uniti-os-spec).
 
 Here *module* has the Standard's meaning: a versioned container of content with one owner (see [`05-vocabulary.md`](05-vocabulary.md)). A capability such as *people* or *decisions* is written in one module or several.
 

@@ -3,7 +3,7 @@
 Status: background, not normative. The words used across Uniti, what they mean, and **which source has the final word**.
 
 - For any term the Uniti Standard defines, its [glossary](https://github.com/UnitiOS/uniti-standard/blob/master/01-glossary.md) is the authority. The definitions below are short paraphrases. The Standard uses American spelling ("organization"); this repository uses British ("organisation"). They mean the same thing.
-- For the system's own terms (kernel, gate, door, component), §2 of the [specification](https://github.com/UnitiOS/UnitiOS-specification) is the authority.
+- For the system's own terms (kernel, gate, door, component), §2 of the [specification](https://github.com/UnitiOS/uniti-os-spec) is the authority.
 - Terms marked **vision** belong to Uniti's intended direction and are defined nowhere normative yet.
 
 ## The Standard's core terms

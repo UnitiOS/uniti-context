@@ -1,6 +1,6 @@
 # From principles to design
 
-Status: background, not normative. Each principle of Uniti, mapped to where the Uniti Standard (v0.1.0) and the Uniti OS v1 specification carry it out. Where this map and the normative text differ, the normative text is right. Rule IDs and documents are in the [Uniti Standard](https://github.com/UnitiOS/uniti-standard); components (C1–C14) and decisions (D-) are in the [specification](https://github.com/UnitiOS/UnitiOS-specification).
+Status: background, not normative. Each principle of Uniti, mapped to where the Uniti Standard (v0.1.0) and the Uniti OS v1 specification carry it out. Where this map and the normative text differ, the normative text is right. Rule IDs and documents are in the [Uniti Standard](https://github.com/UnitiOS/uniti-standard); components (C1–C14) and decisions (D-) are in the [specification](https://github.com/UnitiOS/uniti-os-spec).
 
 **Status:**
 - **Specified:** stated in the Standard or the v1 specification.

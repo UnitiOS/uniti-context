@@ -1,6 +1,6 @@
 # The architecture in plain words
 
-Status: background, not normative. A plain-language guide to the architecture of Uniti OS v1. The authority is the [Uniti OS specification](https://github.com/UnitiOS/UnitiOS-specification) (§2 Architecture and §3 Components) and the [Uniti Standard](https://github.com/UnitiOS/uniti-standard). Component numbers (C1–C14) and decisions (D-) refer to the specification.
+Status: background, not normative. A plain-language guide to the architecture of Uniti OS v1. The authority is the [Uniti OS specification](https://github.com/UnitiOS/uniti-os-spec) (§2 Architecture and §3 Components) and the [Uniti Standard](https://github.com/UnitiOS/uniti-standard). Component numbers (C1–C14) and decisions (D-) refer to the specification.
 
 ## In one sentence
 
